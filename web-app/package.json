@@ -1,0 +1,13 @@
+{
+  "name": "push-notification-web",
+  "version": "1.0.0",
+  "description": "Web CRUD for Push Notifications in an E-Commerce System (Node.js + PostgreSQL)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}

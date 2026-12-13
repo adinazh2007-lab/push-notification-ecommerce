@@ -1,0 +1,9 @@
+node_modules/
+target/
+.env
+*.log
+setup-log.txt
+push-log.txt
+java-app/.idea/*
+!java-app/.idea/runConfigurations/
+*.iml

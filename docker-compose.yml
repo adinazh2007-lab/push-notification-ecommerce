@@ -1,0 +1,13 @@
+# Optional: start both databases with one command:  docker compose up -d
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: ecommerce
+    ports: ["5434:5432"]
+    volumes:
+      - ./database/postgres.sql:/docker-entrypoint-initdb.d/init.sql
+  mongo:
+    image: mongo:7
+    ports: ["27017:27017"]
